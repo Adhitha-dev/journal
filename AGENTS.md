@@ -46,10 +46,14 @@ All 200 curated Y Combinator cases (`YC_001`–`YC_200`, 40 per industry across 
 | 9 | Mistral Small 24B | Mistral AI | Large | ~17 GB | RTX A5000 |
 | 10 | GLM-4.7-Flash 30B MoE | Z.ai | Large | ~17.6 GB | RTX A5000 |
 
-### Setup Checklist on GPU Station
-1. Check `nvidia-smi` to verify which GPU (`5070` vs `A5000`) is attached to the current machine and run only the models that fit comfortably in VRAM.
-2. Verify local runner (`ollama` / `vllm` / `llama.cpp`) and pull/load the exact 4-bit quantized models.
-3. Record an `experiment_manifest.json` logging exact model tag/digest, quantization, parameter count, runtime, and **each model's official knowledge cutoff date** (required for Objective 3).
+### Setup Checklist on GPU Station (Karunya Cosmos Slurm Cluster)
+1. **Never run GPU inference on the login node** (login node has no CUDA allocation). Always submit via `sbatch` or test interactively via `srun`:
+   - RTX 5070 jobs (Models #1–#7): `sbatch -p teach --gres=gpu:1 --cpus-per-task=8 --mem=32G --time=04:00:00 ...`
+   - RTX A5000 jobs (Models #8–#10, when ready): `sbatch -p a5000 --gres=gpu:1 --cpus-per-task=8 --mem=64G --time=06:00:00 ...`
+   - Quick GPU check: `srun -p teach --gres=gpu:1 --cpus-per-task=1 --mem=2G --time=00:10:00 nvidia-smi -L`
+2. **Always work from `~` (`/clusterhome/<username>`)**: Shared NFS across login and compute nodes. Never store datasets, scripts, or results in `/tmp`. Keep `OLLAMA_MODELS` / `HF_HOME` under `~` (or cluster-configured shared cache) so compute nodes can access downloaded weights.
+3. Verify local runner (`ollama` / `vllm` / `llama.cpp`) inside the job allocation and pull/load the exact 4-bit quantized models.
+4. Record an `experiment_manifest.json` logging exact model tag/digest, quantization, parameter count, runtime, and **each model's official knowledge cutoff date** (required for Objective 3).
 
 ---
 
