@@ -17,3 +17,4 @@ Thank you for participating as an expert evaluator. You will evaluate **anonymiz
 
 ## Returning Completed Ratings
 Save your completed sheet as CSV and place all experts' rows combined into `results/human_ratings.csv` (preserving the exact header from `human_eval_sheet.csv`).
+
