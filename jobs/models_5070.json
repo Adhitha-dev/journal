@@ -90,8 +90,8 @@
     "quant": "4bit",
     "vram_est": "~9-10 GB (tight)",
     "knowledge_cutoff": "2024-06",
-    "backup_hf_id": "microsoft/Phi-4-mini-instruct",
+    "backup_hf_id": "Qwen/Qwen2.5-7B-Instruct",
     "backup_quant": "4bit",
-    "backup_vram_est": "~3 GB"
+    "backup_vram_est": "~5 GB"
   }
 ]
