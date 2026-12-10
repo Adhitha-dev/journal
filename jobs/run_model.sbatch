@@ -16,8 +16,9 @@ set -euo pipefail
 MODEL_ID="${1:?Usage: sbatch jobs/run_model.sbatch <hf_model_id> [quant=4bit]}"
 QUANT="${2:-4bit}"
 
-# Store HF weights on node-local disk (/staging or /scratch), NEVER $HOME (5 GB quota!)
-export HF_HOME="$(workdir)/hf_cache"
+# Read pre-downloaded weights from $HOME/hf_cache in offline mode (compute nodes lack direct HF HTTPS)
+export HF_HOME="$HOME/hf_cache"
+export HF_HUB_OFFLINE=1
 export TOKENIZERS_PARALLELISM=false
 
 mkdir -p "$HOME/journal/logs" "$HOME/journal/results"
