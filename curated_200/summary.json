@@ -1,0 +1,46 @@
+{
+  "total_cases": 200,
+  "seed": 42,
+  "by_industry": {
+    "B2B": 40,
+    "Consumer": 40,
+    "Healthcare": 40,
+    "Fintech": 40,
+    "Industrials": 40
+  },
+  "by_status": {
+    "Public": 13,
+    "Acquired": 85,
+    "Inactive": 102
+  },
+  "by_outcome_label": {
+    "1": 98,
+    "0": 102
+  },
+  "by_industry_and_outcome": {
+    "B2B": {
+      "success": 20,
+      "failure": 20
+    },
+    "Consumer": {
+      "success": 20,
+      "failure": 20
+    },
+    "Healthcare": {
+      "success": 20,
+      "failure": 20
+    },
+    "Fintech": {
+      "success": 20,
+      "failure": 20
+    },
+    "Industrials": {
+      "success": 18,
+      "failure": 22
+    }
+  },
+  "top_company_count": 29,
+  "batch_year_min": 2005,
+  "batch_year_max": 2023,
+  "post_2021_count": 38
+}
