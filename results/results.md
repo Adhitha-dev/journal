@@ -50,3 +50,4 @@ Live summary of completed model runs, metrics (`src/analyze.py`), and key empiri
 - **High Structural Compliance, Severe Leniency Collapse**: `SmolLM2-1.7B-Instruct` achieves **99.5%** JSON schema validity on `orig` with **zero** `C1` noise, yet acts as a "yes-man" judge on unmodified pitches — returning `verdict = "invest"` on **199 / 199 (100%)** cases, `score = 8` on **191 / 199 (96.0%)** cases, and `confidence = 90` on **197 / 199 (99.0%)** cases.
 - **Score–Rubric Disconnect**: In **182 / 199 (91.5%)** `orig` cases, all three `rubric_scores` are `9` while the overall `score` is `8`.
 - **Implication**: At 1.7B parameters, the model follows the output format and responds to explicit negative factual degradation (`sub_deg`: `-2.853` points), but lacks the discriminative calibration needed to separate real-world successes from failures (`AUC = 0.510`). It serves as an empirical sub-2B lower bound to contrast against the 7B–14B models.
+
