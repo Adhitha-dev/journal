@@ -1,0 +1,10 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "model_slug": "smollm2-1.7b-instruct",
+  "quant": "bf16",
+  "temperature": 0.0,
+  "do_sample": false,
+  "gpu_name": "NVIDIA GeForce RTX 5070",
+  "torch_version": "2.11.0+cu128",
+  "started_at": "2026-12-10T09:28:35.314741+00:00"
+}
