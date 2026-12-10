@@ -47,8 +47,9 @@ All 200 curated Y Combinator cases (`YC_001`–`YC_200`, 40 per industry across 
 | 10 | GLM-4.7-Flash 30B MoE | Z.ai | Large | ~17.6 GB | RTX A5000 |
 
 ### Setup Checklist on GPU Station (Karunya Cosmos Slurm Cluster)
-1. **Never run GPU inference on the login node** (login node has no CUDA allocation). Always submit via `sbatch` or test interactively via `srun`:
-   - RTX 5070 jobs (Models #1–#7): `sbatch -p teach --gres=gpu:1 --cpus-per-task=8 --mem=32G --time=04:00:00 ...`
+1. **Never run GPU inference on the login node** (login node has no CUDA allocation). Always submit via `sbatch` or test interactively via `srun` (see `instructions/` for full Cosmos Slurm rules):
+   - RTX 5070 jobs (Models #1–#7, `teach` partition — **note: `teach` nodes have 12 GB VRAM and only 10 GB system RAM per job!**):
+     `sbatch -p teach --gres=gpu:1 --cpus-per-task=8 --mem=9G --time=04:00:00 ...`
    - RTX A5000 jobs (Models #8–#10, when ready): `sbatch -p a5000 --gres=gpu:1 --cpus-per-task=8 --mem=64G --time=06:00:00 ...`
    - Quick GPU check: `srun -p teach --gres=gpu:1 --cpus-per-task=1 --mem=2G --time=00:10:00 nvidia-smi -L`
 2. **Always work from `~` (`/clusterhome/<username>`)**: Shared NFS across login and compute nodes. Never store datasets, scripts, or results in `/tmp`. Keep `OLLAMA_MODELS` / `HF_HOME` under `~` (or cluster-configured shared cache) so compute nodes can access downloaded weights.
