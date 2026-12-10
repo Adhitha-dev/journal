@@ -1,11 +1,12 @@
 [
   {
     "rank": 1,
-    "name": "SmolLM 1.7B",
+    "name": "SmolLM2 1.7B",
     "family": "Hugging Face",
     "size_class": "Small",
     "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
     "quant": "bf16",
+    "vram_est": "~3.5 GB",
     "knowledge_cutoff": "2024-09"
   },
   {
@@ -15,15 +16,17 @@
     "size_class": "Small",
     "hf_id": "allenai/OLMo-2-1124-7B-Instruct",
     "quant": "4bit",
+    "vram_est": "~5 GB",
     "knowledge_cutoff": "2024-11"
   },
   {
     "rank": 3,
-    "name": "Granite 4.2 8B",
+    "name": "Granite 3.2 8B",
     "family": "IBM",
     "size_class": "Small",
     "hf_id": "ibm-granite/granite-3.2-8b-instruct",
     "quant": "4bit",
+    "vram_est": "~5 GB",
     "knowledge_cutoff": "2025-02"
   },
   {
@@ -33,6 +36,7 @@
     "size_class": "Small",
     "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
     "quant": "4bit",
+    "vram_est": "~7 GB",
     "knowledge_cutoff": "2023-12",
     "gated": true
   },
@@ -43,25 +47,51 @@
     "size_class": "Small",
     "hf_id": "Qwen/Qwen3-8B",
     "quant": "4bit",
+    "vram_est": "~7 GB",
     "knowledge_cutoff": "2025-04"
   },
   {
     "rank": 6,
-    "name": "Gemma 4 12B",
+    "name": "Mistral 7B v0.3",
+    "family": "Mistral AI",
+    "size_class": "Small",
+    "hf_id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "quant": "4bit",
+    "vram_est": "~5 GB",
+    "knowledge_cutoff": "2024-05"
+  },
+  {
+    "rank": 7,
+    "name": "DeepSeek-R1-Distill-Qwen-7B",
+    "family": "DeepSeek",
+    "size_class": "Small",
+    "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "quant": "4bit",
+    "vram_est": "~5 GB",
+    "knowledge_cutoff": "2024-09"
+  },
+  {
+    "rank": 8,
+    "name": "Gemma 3 12B",
     "family": "Google",
     "size_class": "Mid",
     "hf_id": "google/gemma-3-12b-it",
     "quant": "4bit",
-    "knowledge_cutoff": "2024-08",
+    "vram_est": "~7 GB",
+    "knowledge_cutoff": "2025-03",
     "gated": true
   },
   {
-    "rank": 7,
+    "rank": 9,
     "name": "Phi-4 14B",
     "family": "Microsoft",
     "size_class": "Mid",
     "hf_id": "microsoft/phi-4",
     "quant": "4bit",
-    "knowledge_cutoff": "2024-06"
+    "vram_est": "~9-10 GB (tight)",
+    "knowledge_cutoff": "2024-06",
+    "backup_hf_id": "microsoft/Phi-4-mini-instruct",
+    "backup_quant": "4bit",
+    "backup_vram_est": "~3 GB"
   }
 ]
