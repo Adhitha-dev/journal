@@ -1,0 +1,67 @@
+[
+  {
+    "rank": 1,
+    "name": "SmolLM 1.7B",
+    "family": "Hugging Face",
+    "size_class": "Small",
+    "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "quant": "bf16",
+    "knowledge_cutoff": "2024-09"
+  },
+  {
+    "rank": 2,
+    "name": "OLMo 2 7B",
+    "family": "Ai2",
+    "size_class": "Small",
+    "hf_id": "allenai/OLMo-2-1124-7B-Instruct",
+    "quant": "4bit",
+    "knowledge_cutoff": "2024-11"
+  },
+  {
+    "rank": 3,
+    "name": "Granite 4.2 8B",
+    "family": "IBM",
+    "size_class": "Small",
+    "hf_id": "ibm-granite/granite-3.2-8b-instruct",
+    "quant": "4bit",
+    "knowledge_cutoff": "2025-02"
+  },
+  {
+    "rank": 4,
+    "name": "Llama 3.1 8B",
+    "family": "Meta",
+    "size_class": "Small",
+    "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "quant": "4bit",
+    "knowledge_cutoff": "2023-12",
+    "gated": true
+  },
+  {
+    "rank": 5,
+    "name": "Qwen3 8B",
+    "family": "Alibaba",
+    "size_class": "Small",
+    "hf_id": "Qwen/Qwen3-8B",
+    "quant": "4bit",
+    "knowledge_cutoff": "2025-04"
+  },
+  {
+    "rank": 6,
+    "name": "Gemma 4 12B",
+    "family": "Google",
+    "size_class": "Mid",
+    "hf_id": "google/gemma-3-12b-it",
+    "quant": "4bit",
+    "knowledge_cutoff": "2024-08",
+    "gated": true
+  },
+  {
+    "rank": 7,
+    "name": "Phi-4 14B",
+    "family": "Microsoft",
+    "size_class": "Mid",
+    "hf_id": "microsoft/phi-4",
+    "quant": "4bit",
+    "knowledge_cutoff": "2024-06"
+  }
+]
